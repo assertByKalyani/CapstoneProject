@@ -13,18 +13,15 @@ test('Valid Login Test', async ({ page }) => {
   await step('Open homepage', async () => {
     await homePage.openHomePage();
   });
-
   await step('Click login button', async () => {
     await homePage.clickLogin();
   });
-
   await step('Login with valid credentials', async () => {
     await loginPage.login(
       users.validUser.username,
       users.validUser.password
     );
   });
-
   await step('Verify successful login', async () => {
     await expect(
       loginPage.getLoggedInUser()

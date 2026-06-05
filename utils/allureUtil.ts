@@ -6,8 +6,7 @@ export async function step(
 ) {
 
   await allure.step(name, async () => {
-
-    await action();
+  await action();
 
   });
 }

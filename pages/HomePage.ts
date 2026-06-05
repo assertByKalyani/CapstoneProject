@@ -10,4 +10,12 @@ export class HomePage {
   async clickLogin() {
     await this.page.click('#login2');
   }
+
+  async selectProduct(productName: string){
+    await this.page.click(`//a[text()='${productName}']`);
+    }
+  
+  async openCart() {
+     await this.page.click('#cartur');
+  }  
 }
